@@ -1,0 +1,20 @@
+[Unit]
+Description=LabMate API (Express)
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/var/www/labmate/backend
+Environment=NODE_ENV=production
+Environment=PORT=4000
+ExecStart=/usr/bin/npm run start
+Restart=always
+RestartSec=3
+# Keep the API from eating the whole 1GB box
+MemoryMax=400M
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,163 @@
+/* ------------------------------------------------------------------
+   Design tokens
+   One source of truth for colour, type, spacing, motion and elevation.
+   Light is the default; dark is opt-in via [data-theme="dark"] on <html>.
+   ------------------------------------------------------------------ */
+
+:root {
+  /* Brand + neutrals */
+  --brand-50: #eef2ff;
+  --brand-100: #e0e7ff;
+  --brand-200: #c7d2fe;
+  --brand-300: #a5b4fc;
+  --brand-400: #818cf8;
+  --brand-500: #6366f1;
+  --brand-600: #4f46e5;
+  --brand-700: #4338ca;
+
+  --accent-400: #22d3ee;
+  --accent-500: #06b6d4;
+
+  /* Surfaces */
+  --bg: #f6f7fb;
+  --bg-tint: radial-gradient(1200px 600px at 15% -10%, #e6ecff 0%, transparent 60%),
+    radial-gradient(900px 500px at 95% 0%, #e6fbff 0%, transparent 55%);
+  --surface: #ffffff;
+  --surface-2: #f9fafc;
+  --surface-3: #f1f3f9;
+  --surface-inset: #eef1f7;
+  --overlay: rgba(15, 23, 42, 0.45);
+
+  /* Text */
+  --text: #101426;
+  --text-muted: #5a6480;
+  --text-soft: #808aa6;
+  --text-invert: #ffffff;
+
+  /* Lines */
+  --border: #e4e8f1;
+  --border-strong: #d2d9e8;
+  --ring: rgba(99, 102, 241, 0.35);
+
+  /* Status */
+  --ok: #16a34a;
+  --ok-soft: #dcfce7;
+  --warn: #d97706;
+  --warn-soft: #fef3c7;
+  --danger: #dc2626;
+  --danger-soft: #fee2e2;
+  --info: #2563eb;
+  --info-soft: #dbeafe;
+
+  /* Subject accents — used by cards, chips and simulation chrome */
+  --subj-science: #0d9488;
+  --subj-science-2: #34d399;
+  --subj-physics: #2563eb;
+  --subj-physics-2: #22d3ee;
+  --subj-chemistry: #ea580c;
+  --subj-chemistry-2: #f59e0b;
+  --subj-biology: #059669;
+  --subj-biology-2: #84cc16;
+  --subj-mathematics: #7c3aed;
+  --subj-mathematics-2: #c084fc;
+  --subj-cs: #db2777;
+  --subj-cs-2: #fb7185;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(16, 20, 38, 0.05);
+  --shadow-sm: 0 2px 6px rgba(16, 20, 38, 0.06), 0 1px 2px rgba(16, 20, 38, 0.04);
+  --shadow-md: 0 10px 24px -12px rgba(16, 20, 38, 0.22), 0 2px 6px rgba(16, 20, 38, 0.05);
+  --shadow-lg: 0 24px 48px -20px rgba(16, 20, 38, 0.3), 0 6px 16px rgba(16, 20, 38, 0.07);
+
+  /* Radii */
+  --r-xs: 8px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 18px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  /* Spacing scale */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 32px;
+  --s-8: 40px;
+  --s-9: 56px;
+  --s-10: 72px;
+
+  /* Type */
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', monospace;
+  --font-math: 'Cambria Math', 'Latin Modern Math', Georgia, 'Times New Roman', serif;
+
+  --t-xs: 0.75rem;
+  --t-sm: 0.8125rem;
+  --t-base: 0.9375rem;
+  --t-md: 1rem;
+  --t-lg: 1.125rem;
+  --t-xl: 1.375rem;
+  --t-2xl: 1.75rem;
+  --t-3xl: 2.25rem;
+  --t-4xl: 3rem;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 120ms;
+  --dur: 200ms;
+  --dur-slow: 380ms;
+
+  /* Layout */
+  --page-max: 1240px;
+  --header-h: 64px;
+}
+
+[data-theme='dark'] {
+  --bg: #0b0f1a;
+  --bg-tint: radial-gradient(1200px 600px at 15% -10%, #16204a 0%, transparent 60%),
+    radial-gradient(900px 500px at 95% 0%, #0d2b39 0%, transparent 55%);
+  --surface: #131828;
+  --surface-2: #171d31;
+  --surface-3: #1d2439;
+  --surface-inset: #0f1424;
+  --overlay: rgba(2, 6, 18, 0.6);
+
+  --text: #eef1f9;
+  --text-muted: #a3adc7;
+  --text-soft: #7d88a5;
+
+  --border: #262e46;
+  --border-strong: #333d5c;
+  --ring: rgba(129, 140, 248, 0.45);
+
+  --ok: #4ade80;
+  --ok-soft: rgba(34, 197, 94, 0.16);
+  --warn: #fbbf24;
+  --warn-soft: rgba(245, 158, 11, 0.16);
+  --danger: #f87171;
+  --danger-soft: rgba(239, 68, 68, 0.16);
+  --info: #60a5fa;
+  --info-soft: rgba(59, 130, 246, 0.16);
+
+  --subj-science: #2dd4bf;
+  --subj-science-2: #6ee7b7;
+  --subj-physics: #60a5fa;
+  --subj-physics-2: #67e8f9;
+  --subj-chemistry: #fb923c;
+  --subj-chemistry-2: #fcd34d;
+  --subj-biology: #34d399;
+  --subj-biology-2: #a3e635;
+  --subj-mathematics: #a78bfa;
+  --subj-mathematics-2: #d8b4fe;
+  --subj-cs: #f472b6;
+  --subj-cs-2: #fda4af;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 12px 28px -14px rgba(0, 0, 0, 0.7), 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 28px 56px -24px rgba(0, 0, 0, 0.8), 0 8px 20px rgba(0, 0, 0, 0.45);
+}

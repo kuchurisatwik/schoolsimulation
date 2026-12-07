@@ -1,0 +1,19 @@
+node_modules
+dist
+.vite
+*.local
+backend/node_modules
+backend/dist
+backend/data/*.json
+!backend/data/.gitkeep
+.DS_Store
+
+# Build artefacts and credentials that must never be committed
+tsconfig.tsbuildinfo
+*.pem
+*.key
+.env
+.env.*
+
+# Superseded code kept for reference, not shipped or tracked
+legacy/

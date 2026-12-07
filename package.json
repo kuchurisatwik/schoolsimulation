@@ -1,0 +1,38 @@
+{
+  "name": "labmate",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "LabMate \u2014 a simulation-first learning platform for students of classes 6 to 12",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "backend": "npm --prefix backend run dev",
+    "backend:install": "npm --prefix backend install",
+    "smoke": "tsx scripts/smoke.ts",
+    "check:render": "tsx scripts/render-check.ts",
+    "verify": "npm run typecheck && npm run smoke && npm run audit:sims && npm run audit:quiz && npm run audit:ncert && npm run check:render",
+    "catalogue": "tsx scripts/catalogue.ts",
+    "audit:sims": "tsx scripts/sim-audit.ts",
+    "audit:quiz": "tsx scripts/quiz-audit.ts",
+    "audit:ncert": "tsx scripts/ncert-audit.ts",
+    "audit:ui": "node scripts/ui-audit.mjs",
+    "audit:controls": "node scripts/sim-controls-audit.mjs",
+    "verify:browser": "npm run audit:ui && npm run audit:controls"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.2",
+    "tsx": "^4.23.12",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.9"
+  }
+}
